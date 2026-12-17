@@ -65,7 +65,7 @@ runs:
     - name: 'Setup JFrog CLI'
       if: steps.validate.outputs.dry_run == 'false'
       # yamllint disable-line rule:line-length
-      uses: jfrog/setup-jfrog-cli@4c2f06da03095113100534a16d58d8a252680949  # v5.3.5
+      uses: jfrog/setup-jfrog-cli@6675b0cafba62cbd35fa7ea400b8add57b450719  # v5.3.7
       env:
         JF_URL: "${{ inputs.artifactory_url }}"
         JF_ACCESS_TOKEN: "${{ inputs.access_token }}"
